@@ -1,200 +1,113 @@
-/*formatting for the website*/
-html {
-    background-color: #ffb5b5;
-}
 
-title {
-    font-family: "Verdana";
-}
-
-/* The hero image */
-.hero-image {
-  /* Use "linear-gradient" to add a darken background effect to the image. This will make the text easier to read */
-  background-image: linear-gradient(rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.75)), url("../IMG/JPhEC_Graphics_01LogoYellow.png");
-
-  /* Set a specific height */
-    height: 50vh;
-
-  /* Position and center the image to scale nicely on all screens */
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: cover;
-  position: relative;
-}
-
-/* Place text in the middle of the image */
-.hero-text {
-  text-align: center;
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  color: white;
-}
-
-.button-link {
-  display: inline-block;
-  padding: 10px 20px;
-  background-color: #007BFF;
-  color: white;
-  text-decoration: none; /* Removes the underline */
-  border-radius: 5px;
-  font-family: sans-serif;
-  text-align: center;
-}
-
-.button-link:hover {
-  background-color: #0056b3; /* Darkens the button on hover */
-}
-
-body {
-    min-height: 100vh;
+/* General Main Content */
+.main-content {
+    max-width: 1050px;
     width: 90%;
-    background-color: #d2e4d9;
-    font-family: "Verdana", Geneva, Tahoma, sans-serif;
-    margin: 0 auto;
-    image-orientation: flip;
+    margin: 50px auto;
+    line-height: 1.7;
+    color: #222;
 }
 
-.image-container {
-    display: flex;
-    justify-content: center;
-    /* Centers horizontally */
-    align-items: center;
-    /* Centers vertically */
-    padding: 0px, 0px, 50px, 0px;
-    /* Takes up 100% of the viewport height */
+.main-content section {
+    margin-bottom: 50px;
 }
 
-img {
-    max-width: 320.5px;
-    /* Ensures responsiveness */
-    height: auto;
+.main-content h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+    color: #183b65;
 }
 
-
-header {
-    background-color: #ffe4e8;
-    text-align: center;
-    padding: 50px 50px 50px 50px;
-    padding: 0.5em;
-
+.main-content h3 {
+    font-size: 20px;
+    margin: 20px 0 12px;
 }
 
-h1,
-h2,
-h3,
-h4,
-h5 {
-
-    padding-left: 50px;
-    padding-right: 50px;
-
-    font-family: "Mozilla Text", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: auto;
-    font-style: normal;
-
+.main-content p {
+    font-size: 16px;
+    margin-bottom: 15px;
 }
 
-h2 {
-    font-size: 2em;
-        text-align: left;
-        color: #ff005d;
+.main-content a {
+    color: #2456a6;
+    font-weight: 600;
 }
 
-h1 {
-    font-size: 3em;
-    color: #ff1267;
-    text-align: center;
+/* Update Notice */
+.update-notice {
+    color: #666;
+    font-size: 14px !important;
+    font-style: italic;
 }
 
-h4{
-    font-size: 1.5em;
-    color: #004c61;
-    text-align: center;
-}
-
-h5{
-    font-size: 1em;
-    color: #ffdae7;
-    text-align: center;
-
-}
-
-p {
-    font-family: "Mozilla Text", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: <weight>;
-    font-style: normal;
-    color: #4e0d25;
-    padding-left: 50px;
-    padding-right: 50px;
-}
-
-
-nav {}
-
-nav ul {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin: 50px;
-    padding: 1em 0;
-}
-
-nav ul li {
-    list-style-type: none;
-
-}
-
-nav a {
-    font-size: 1.5em;
-    font-family: "Mozilla Text", sans-serif;
-    padding: 1em;
-    text-decoration: none;
-    color: #ff1267;
-    text-transform: uppercase;
-}
-
-nav a:hover {
-    color: #d2e4d9;
-    background-color: #ff1267;
-}
-
-
-.cards {
-    margin: 20px auto;
-    width: 95%;
-    max-width: 2000px;
+/* Competition Information */
+.info-grid {
     display: grid;
-    grid-template-columns: repeat(1);
-    gap: 20px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 25px;
 }
 
-.card {
-    background-color: #ffffff;
-    border-radius: 5px;
-    max-width: 100%;
-    box-shadow: 0px 0px 10px 5px rgba(197, 24, 65, 0.5);
-    display: flex;
-    flex-flow: row;
+.info-card {
+    background-color: #f2f5f9;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
 }
 
-.cardPic {
-    margin:10px 10px 7px 10px;
+.info-card h3 {
+    margin-top: 0;
+    font-size: 17px;
 }
 
-.detailpage {
-    display: flex;
+.info-card p {
+    margin-bottom: 0;
+}
+
+.small-note {
+    font-size: 14px !important;
+    color: #666;
+    margin-top: 20px;
+}
+
+/* Prize Lists */
+.prize-list {
+    background-color: #f2f5f9;
+    padding: 15px 25px;
+    border-radius: 10px;
+    margin: 15px 0 25px;
+}
+
+.prize-list p {
+    margin: 8px 0;
+}
+
+/* Power Duo */
+.power-duo {
+    background-color: #f2f5f9;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* Rules and Registration */
+.rules-link {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: #f2f5f9;
+    border-radius: 10px;
+}
+
+.rules-link .button-link {
+    display: inline-block;
+    margin: 15px auto 0;
 }
 
 /* Sponsor Section */
 .sponsor {
     text-align: center;
-    padding: 40px 10%;
+    padding: 45px 10%;
     margin: 40px auto;
-    background-color: #f4f6f8;
+    background-color: #f2f5f9;
 }
 
 .sponsor h2 {
@@ -208,18 +121,22 @@ nav a:hover {
     justify-content: center;
     gap: 40px;
     max-width: 900px;
-    margin: auto;
-    text-align: left;
+    margin: 0 auto;
+}
+
+.sponsor-logo,
+.sponsor-info {
+    flex: 1;
 }
 
 .sponsor-logo {
-    flex: 1;
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
 .sponsor-logo img {
+    display: block;
     max-width: 250px;
     width: 100%;
     height: auto;
@@ -227,7 +144,7 @@ nav a:hover {
 }
 
 .sponsor-info {
-    flex: 2;
+    text-align: center;
 }
 
 .sponsor-info h3 {
@@ -237,35 +154,47 @@ nav a:hover {
 
 .sponsor-info p {
     font-size: 16px;
-    line-height: 1.6;
-    margin-bottom: 15px;
+    line-height: 1.7;
+    margin-bottom: 20px;
 }
 
 .sponsor-info a {
-    color: #2456a6;
-    font-weight: bold;
+    display: inline-block;
+    margin: 10px auto 0;
+    padding: 10px 20px;
+    background-color: #2456a6;
+    color: white;
     text-decoration: none;
+    border-radius: 6px;
+    text-align: center;
 }
 
 .sponsor-info a:hover {
-    text-decoration: underline;
+    background-color: #183b65;
 }
 
-/* Mobile responsiveness */
-@media (max-width: 650px) {
+/* Mobile Responsiveness */
+@media (max-width: 750px) {
+    .info-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
     .sponsor-content {
         flex-direction: column;
-        text-align: center;
+        gap: 20px;
     }
 
     .sponsor-logo img {
         max-width: 200px;
     }
+
+    .main-content {
+        width: 92%;
+    }
 }
 
-footer {
-    color: #f433af;
-    font-family: "Mozilla Text", sans-serif;
-    padding-left: 50px;
-    padding-right: 50px;
+@media (max-width: 450px) {
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
 }
