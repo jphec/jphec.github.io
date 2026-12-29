@@ -189,6 +189,80 @@ nav a:hover {
     display: flex;
 }
 
+/* Sponsor Section */
+.sponsor {
+    text-align: center;
+    padding: 40px 10%;
+    margin: 40px auto;
+    background-color: #f4f6f8;
+}
+
+.sponsor h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.sponsor-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    max-width: 900px;
+    margin: auto;
+    text-align: left;
+}
+
+.sponsor-logo {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sponsor-logo img {
+    max-width: 250px;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.sponsor-info {
+    flex: 2;
+}
+
+.sponsor-info h3 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.sponsor-info p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.sponsor-info a {
+    color: #2456a6;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.sponsor-info a:hover {
+    text-decoration: underline;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 650px) {
+    .sponsor-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .sponsor-logo img {
+        max-width: 200px;
+    }
+}
+
 footer {
     color: #f433af;
     font-family: "Mozilla Text", sans-serif;
