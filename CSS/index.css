@@ -3,6 +3,11 @@
    GENERAL WEBSITE FORMATTING
 ===================================== */
 
+<button type="button" style="background-color: #d2e4d9; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer;">
+  Styled Button
+</button>
+
+
 html {
     background-color: #ffb5b5;
 }
