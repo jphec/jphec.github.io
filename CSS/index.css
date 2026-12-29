@@ -70,21 +70,24 @@ header {
    NAVIGATION
 ===================================== */
 
+nav {}
+
 nav ul {
     display: flex;
     align-items: center;
     justify-content: center;
-    flex-wrap: wrap;
-    margin: 30px;
+    margin: 50px;
     padding: 1em 0;
 }
 
 nav ul li {
     list-style-type: none;
+
 }
 
 nav a {
     font-size: 1.5em;
+    font-family: "Mozilla Text", sans-serif;
     padding: 1em;
     text-decoration: none;
     color: #ff1267;
@@ -95,6 +98,7 @@ nav a:hover {
     color: #d2e4d9;
     background-color: #ff1267;
 }
+
 
 /* =====================================
    HERO IMAGE
