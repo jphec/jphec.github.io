@@ -4,38 +4,42 @@
     max-width: 1050px;
     width: 90%;
     margin: 50px auto;
+    font-family: inherit;
     line-height: 1.7;
-    color: #222;
 }
 
 .main-content section {
-    margin-bottom: 50px;
+    margin-bottom: 45px;
 }
 
 .main-content h2 {
+    font-family: inherit;
     font-size: 28px;
+    font-weight: 700;
     margin-bottom: 12px;
-    color: #183b65;
 }
 
 .main-content h3 {
+    font-family: inherit;
     font-size: 20px;
+    font-weight: 600;
     margin: 20px 0 12px;
 }
 
 .main-content p {
+    font-family: inherit;
     font-size: 16px;
+    font-weight: 400;
+    line-height: 1.7;
     margin-bottom: 15px;
 }
 
 .main-content a {
-    color: #2456a6;
-    font-weight: 600;
+    font-family: inherit;
 }
 
 /* Update Notice */
 .update-notice {
-    color: #666;
     font-size: 14px !important;
     font-style: italic;
 }
@@ -49,10 +53,10 @@
 }
 
 .info-card {
-    background-color: #f2f5f9;
     padding: 20px;
     border-radius: 10px;
     text-align: center;
+    border: 1px solid rgba(128, 128, 128, 0.3);
 }
 
 .info-card h3 {
@@ -64,17 +68,11 @@
     margin-bottom: 0;
 }
 
-.small-note {
-    font-size: 14px !important;
-    color: #666;
-    margin-top: 20px;
-}
-
 /* Prize Lists */
 .prize-list {
-    background-color: #f2f5f9;
     padding: 15px 25px;
     border-radius: 10px;
+    border: 1px solid rgba(128, 128, 128, 0.3);
     margin: 15px 0 25px;
 }
 
@@ -84,17 +82,17 @@
 
 /* Power Duo */
 .power-duo {
-    background-color: #f2f5f9;
     padding: 25px;
     border-radius: 10px;
+    border: 1px solid rgba(128, 128, 128, 0.3);
 }
 
-/* Rules and Registration */
+/* Rules Section */
 .rules-link {
     text-align: center;
     padding: 30px 20px;
-    background-color: #f2f5f9;
     border-radius: 10px;
+    border: 1px solid rgba(128, 128, 128, 0.3);
 }
 
 .rules-link .button-link {
@@ -105,13 +103,15 @@
 /* Sponsor Section */
 .sponsor {
     text-align: center;
-    padding: 45px 10%;
+    padding: 40px 10%;
     margin: 40px auto;
-    background-color: #f2f5f9;
+    font-family: inherit;
 }
 
 .sponsor h2 {
+    font-family: inherit;
     font-size: 28px;
+    font-weight: 700;
     margin-bottom: 30px;
 }
 
@@ -148,12 +148,16 @@
 }
 
 .sponsor-info h3 {
+    font-family: inherit;
     font-size: 23px;
+    font-weight: 600;
     margin-bottom: 12px;
 }
 
 .sponsor-info p {
+    font-family: inherit;
     font-size: 16px;
+    font-weight: 400;
     line-height: 1.7;
     margin-bottom: 20px;
 }
@@ -162,15 +166,9 @@
     display: inline-block;
     margin: 10px auto 0;
     padding: 10px 20px;
-    background-color: #2456a6;
-    color: white;
-    text-decoration: none;
-    border-radius: 6px;
+    font-family: inherit;
     text-align: center;
-}
-
-.sponsor-info a:hover {
-    background-color: #183b65;
+    border-radius: 6px;
 }
 
 /* Mobile Responsiveness */
